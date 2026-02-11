@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SpectraCode.Shared.Core/SpectraCode.Shared.Core.csproj" />
+    <Project Path="src/SpectraCode.Shared.ARXML/SpectraCode.Shared.ARXML.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SpectraCode.Shared.Tests/SpectraCode.Shared.Tests.csproj" />
+  </Folder>
+</Solution>
